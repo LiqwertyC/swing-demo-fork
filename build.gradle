@@ -49,6 +49,7 @@ dependencies {
 
 plugins {
     id 'java'
+    id 'edu.sc.seis.launch4j' version '3.0.6' //  version '2.5.4'
 }
 
 repositories {
@@ -58,4 +59,8 @@ repositories {
 dependencies {
     implementation 'org.slf4j:slf4j-api:1.7.7'  // было compile 11 ЛЕТ НАЗАД
     testImplementation 'junit:junit:4.11'  // было testCompile 11 ЛЕТ НАЗАД
+}
+
+launch4j {
+    mainClassName = 'SwingDemo' // главный класс
 }
